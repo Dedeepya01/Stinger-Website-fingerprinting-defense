@@ -26,10 +26,10 @@ Libraries:
  - Scapy : For packet manipulation
  - Numpy : For traffic trace analysis
  - Selenium: For generating real traffic
-# Results
+## Results
 The output shows performance of stinger defense mechanism against website fingerprinting attacks.
 - Bandwidth indicates efficient traffic modification.
 - Sequence poisoning alters packet direction patterns to confuse attacker models.
 - IAT Jittering introduces timing variations to break temporal features.
-# Conclusion
+## Conclusion
 Website Fingerprinting poses a serious threat to user privacy even in encrypted networks like Tor. Existing defense methods suffer from high overhead and limited effectiveness. Stinger provides a lightweight solution using Sequence Poisoning and IAT Jittering. It successfully modifies traffic patterns to confuse attacker models. The approach achieves a good balance between privacy protection and system performance.
