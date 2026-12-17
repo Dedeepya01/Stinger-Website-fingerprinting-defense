@@ -3,7 +3,9 @@
 ## Introduction
 Hackers can guess which website we visit by looking at internet traffic patterns.This is called website fingerprinting. Website Fingerprinting (WF) attacks can identify user activity by analyzing encrypted traffic patterns.
 Website fingerprinting creates a serious privacy risk because attackers may identify a user's browsing activity without accessing the actual encrypted data. Machine learning techniques can make this identification even more accurate.
+
 Existing defense methods rely on heavy padding, leading to high bandwidth usage and increased latency. Modern Deep Learning models can still bypass many traditional defense techniques.
+
 There is a need for an effective privacy protection technique that can hide website traffic patterns while maintaining good network performance and minimizing additional overhead.
 ## Stinger 
 Stinger is a lightweight approach using packet sequence poisoning by modifying traffic patterns. It aims to improve online privacy by making encrypted network traffic patterns difficult for attackers to recognize.The main goal of Stinger is to prevent attackers from accurately identifying visited websites using machine learning models while keeping additional network overhead and performance impact as low as possible.
@@ -15,6 +17,7 @@ Stinger is a lightweight approach using packet sequence poisoning by modifying t
 ## Technology stack
 
 Programming Language: Python 3.9+
+
 Backend: PyTorch 
 Libraries:
  - Scapy : For packet manipulation
