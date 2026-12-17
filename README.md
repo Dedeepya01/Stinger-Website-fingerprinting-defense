@@ -8,7 +8,9 @@ Existing defense methods rely on heavy padding, leading to high bandwidth usage 
 
 There is a need for an effective privacy protection technique that can hide website traffic patterns while maintaining good network performance and minimizing additional overhead.
 ## Stinger 
-Stinger is a lightweight approach using packet sequence poisoning by modifying traffic patterns. It aims to improve online privacy by making encrypted network traffic patterns difficult for attackers to recognize.The main goal of Stinger is to prevent attackers from accurately identifying visited websites using machine learning models while keeping additional network overhead and performance impact as low as possible.
+Stinger is a lightweight approach using packet sequence poisoning by modifying traffic patterns. It aims to improve online privacy by making encrypted network traffic patterns difficult for attackers to recognize.
+
+The main goal of Stinger is to prevent attackers from accurately identifying visited websites using machine learning models while keeping additional network overhead and performance impact as low as possible.
 - Stinger is a lightweight defense mechanism designed to protect against WF attacks.
 - It uses packet sequence poisoning instead of heavy padding techniques.
 - Smart dummy packets are inserted at important positions in the traffic.
@@ -19,6 +21,7 @@ Stinger is a lightweight approach using packet sequence poisoning by modifying t
 Programming Language: Python 3.9+
 
 Backend: PyTorch 
+
 Libraries:
  - Scapy : For packet manipulation
  - Numpy : For traffic trace analysis
