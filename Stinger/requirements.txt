@@ -1,0 +1,7 @@
+flask
+numpy
+requests
+werkzeug
+jinja2
+itsdangerous
+click
